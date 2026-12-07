@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L’Homme Valore</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,600;0,6..96,700;0,6..96,800;1,6..96,600;1,6..96,700&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="notice bleed"><p class="label">Gratis ongkir di atas Rp 500.000 &nbsp;/&nbsp; Sampel 2 ml di setiap pesanan</p></div>
+
+<header class="site-header bleed">
+  <div class="wrap">
+    <nav class="nav label" aria-label="Menu utama">
+      <a href="#katalog">Koleksi</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+    <a class="brand" href="#atas">L’Homme<b>Valore</b></a>
+    <button class="cart-btn label" id="open-cart" type="button">Keranjang <span class="badge" id="cart-count">0</span></button>
+  </div>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="label gold">Eau de parfum pria</span>
+        <h1>Parfum pria untuk <em>hari yang panjang</em>.</h1>
+        <p>Delapan aroma pilihan dalam ukuran 30, 50, dan 100 ml. Setiap parfum ditulis dengan nada atas, tengah, dan dasar, supaya kamu tahu apa yang tercium sejak semprotan pertama sampai sore hari.</p>
+        <div class="actions">
+          <a class="btn" href="#katalog">Lihat koleksi</a>
+          <a class="link" href="#tentang">Tentang kami</a>
+        </div>
+        <div class="facts label"><span>8 aroma</span><span>30 / 50 / 100 ml</span><span>Rp 259rb – 489rb</span></div>
+      </div>
+      <div class="frame">
+        <div class="bottle" id="hero-bottle" role="img" aria-label="Ilustrasi botol parfum"></div>
+        <p class="cap label">N° 01 &nbsp;<span class="gold">/</span>&nbsp; Noir Cèdre</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="moods bleed" aria-labelledby="mood-judul">
+    <div class="wrap">
+      <h2 id="mood-judul">Pilih menurut suasana</h2>
+      <button class="mood label" type="button" data-cat="Aromatik">Rapat penting</button>
+      <button class="mood label" type="button" data-cat="Fresh">Akhir pekan</button>
+      <button class="mood label" type="button" data-cat="Oriental">Makan malam</button>
+      <button class="mood label" type="button" data-cat="Woody">Hujan sore</button>
+    </div>
+  </section>
+
+  <section class="section" id="katalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Koleksi</h2>
+        <span class="label" style="color:var(--muted)">Nada atas / tengah / dasar di tiap kartu</span>
+      </div>
+      <div class="toolbar">
+        <div class="chips label" id="chips">
+          <button class="chip" type="button" data-cat="Semua" aria-pressed="true">Semua</button>
+          <button class="chip" type="button" data-cat="Woody" aria-pressed="false">Woody</button>
+          <button class="chip" type="button" data-cat="Fresh" aria-pressed="false">Fresh</button>
+          <button class="chip" type="button" data-cat="Oriental" aria-pressed="false">Oriental</button>
+          <button class="chip" type="button" data-cat="Aromatik" aria-pressed="false">Aromatik</button>
+        </div>
+        <input class="field" id="search" type="search" placeholder="Cari nama atau bahan" aria-label="Cari parfum">
+        <select class="field" id="sort" aria-label="Urutkan">
+          <option value="default">Urutan N°</option>
+          <option value="murah">Harga terendah</option>
+          <option value="mahal">Harga tertinggi</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="layanan" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head"><h2>Dari botol ke pintumu</h2></div>
+      <div class="steps">
+        <div class="step"><span class="rom">I.</span><h3>Pilih aroma</h3><p>Cari lewat suasana, kategori, atau bahan favoritmu, lalu masukkan ke keranjang.</p></div>
+        <div class="step"><span class="rom">II.</span><h3>Dikemas dengan rapi</h3><p>Setiap botol dibungkus kotak yang bisa didaur ulang dan dicek sebelum dikirim.</p></div>
+        <div class="step"><span class="rom">III.</span><h3>Sampai di alamatmu</h3><p>Sampel 2 ml ikut terkirim di setiap pesanan untuk kamu coba aroma lain.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tentang" style="padding-top:0">
+    <div class="wrap split">
+      <div class="about">
+        <h2>Tentang L’Homme Valore</h2>
+        <p>L’Homme Valore adalah toko parfum pria online. Nama kami memadukan “l’homme”, kata Prancis untuk pria, dan “valore”, kata Italia untuk nilai. Kami memilih aroma yang rapi dipakai ke kantor, makan malam, atau sekadar jalan sore.</p>
+        <p>Belum yakin memilih? Tulis pesan lewat formulir, kami bantu cocokkan dengan aroma yang biasa kamu pakai.</p>
+      </div>
+      <div class="contact" id="kontak">
+        <h2>Hubungi kami</h2>
+        <form id="contact-form">
+          <label for="c-nama">Nama</label>
+          <input class="field field-full" id="c-nama" required>
+          <label for="c-email">Email</label>
+          <input class="field field-full" id="c-email" type="email" required>
+          <label for="c-pesan">Pesan</label>
+          <textarea class="field field-full" id="c-pesan" required></textarea>
+          <p style="margin:1.4rem 0 0"><button class="btn" type="submit">Kirim pesan</button></p>
+          <p class="msg" id="contact-msg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bleed">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#atas">L’Homme<b>Valore</b></a>
+      <p>Parfum pria untuk hari yang panjang.</p>
+    </div>
+    <nav class="label" aria-label="Menu footer">
+      <a href="#katalog">Koleksi</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <p class="legal label">© 2026 L’Homme Valore</p>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Keranjang belanja" hidden>
+  <header><h2>Keranjang</h2><button class="close" id="close-cart" type="button" aria-label="Tutup keranjang">×</button></header>
+  <div class="items" id="items"></div>
+  <div class="total"><span>Total</span><span id="total">Rp 0</span></div>
+  <form class="checkout" id="checkout" hidden>
+    <label for="nama">Nama penerima</label>
+    <input class="field" id="nama" required>
+    <label for="alamat">Alamat pengiriman</label>
+    <textarea class="field" id="alamat" rows="2" required></textarea>
+    <button class="btn" type="submit">Pesan sekarang</button>
+    <p class="note">Pembayaran online belum tersedia.</p>
+  </form>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
